@@ -167,14 +167,14 @@ application walkthrough.
    vocabulary, insertion order, B-tree order, and machine.
 5. **How tolerant was the retrieval model?** The expected term was in the
    top eight for 12/12 typos with both k-gram filtering and full-vocabulary
-   Levenshtein, with k-gram checking about 99.9% fewer candidates. Wildcards
-   and Soundex add coverage, but Soundex returns unrelated sound-alikes.
-6. **Limitations.** 55 documents and 12 queries; relevance is defined by
+   Levenshtein, with k-gram checking about 99.9% fewer candidates.
+   Wildcards add coverage beyond exact and misspelled-term matching.
+7. **Limitations.** 55 documents and 12 queries; relevance is defined by
    hand-listed surface forms, which rewards variant matching and ignores
    topical relevance; unranked OR/AND retrieval with simple term-count scoring;
    in-memory trees with one benchmark configuration; no spreadsheet support;
    single-machine timings.
-7. **Improvements.** Use TF-IDF or BM25 ranking, build larger and topical
+8. **Improvements.** Use TF-IDF or BM25 ranking, build larger and topical
    relevance judgments, add fuzzy phrase matching, test several B-tree orders
    and larger vocabularies with disk-based structures, and combine
    edit-distance with phonetic ranking for tolerant search.
