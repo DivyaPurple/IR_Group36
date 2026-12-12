@@ -114,7 +114,6 @@ streamlit run app.py
 | ✅ | Binary Search Tree and B-tree term dictionaries |
 | ✅ | Wildcard queries with k-gram candidate filtering |
 | ✅ | K-gram spelling and edit-distance correction |
-| ✅ | Soundex phonetic suggestions |
 | ✅ | Streamlit document upload and corpus search |
 
 ---
