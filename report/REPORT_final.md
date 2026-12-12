@@ -101,10 +101,8 @@ For the corpus-derived phrase `a scandal in`, the biword index returned
 `SH010`. The biword-only `SH033` result demonstrates that pair membership does
 not prove the whole phrase is consecutive and ordered.
 
-The Tolerant retrieval tab also demonstrates wildcard matching and Soundex. In
-the recorded run, the `beck` Soundex query returned eight suggestions and included `back`,
-but also returned unrelated sound-alike terms. Phonetic similarity is therefore
-a candidate-generation aid, not a semantic relevance test.
+The Tolerant retrieval tab also demonstrates wildcard matching, using k-gram
+candidate filtering followed by full-pattern verification.
 
 ## BITS Virtual Lab execution and video evidence
 
