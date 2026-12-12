@@ -115,7 +115,7 @@ The screenshots in `screenshots/` are extracted directly from the supplied
 screen recording; no earlier local-browser screenshots have been used.
 
 The accompanying setup instructions describe installing Streamlit, starting
-`IR.py` on port 8501 with the server bound to `0.0.0.0`, and opening a
+`app.py` on port 8501 with the server bound to `0.0.0.0`, and opening a
 Cloudflare tunnel to `http://localhost:8501`. The video captures the resulting
 application workflow in the Virtual Lab.
 
