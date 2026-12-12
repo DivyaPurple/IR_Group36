@@ -451,7 +451,8 @@ def ensure_nltk_language_data() -> None:
                 "`python -m nltk.downloader wordnet omw-1.4 "
                 "averaged_perceptron_tagger_eng`. "
                 f"(Bundled data directory {BUNDLED_NLTK_DATA_DIR} exists: "
-                f"{BUNDLED_NLTK_DATA_DIR.is_dir()}.)" from error
+                f"{BUNDLED_NLTK_DATA_DIR.is_dir()}.)"
+            ) from error
         if not downloaded or not _nltk_resource_available(resource_paths):
             raise MissingLanguageDataError(
                 f"Unable to obtain NLTK data {package!r}. Check network access or run "
