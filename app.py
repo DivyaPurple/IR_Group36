@@ -122,6 +122,9 @@ if REPOSITORY_ROOT is None:
 # Use the NLTK data bundled in the repository (nltk_data/) so deployments such as
 # Streamlit Cloud do not depend on downloading it at runtime.
 BUNDLED_NLTK_DATA_DIR = REPOSITORY_ROOT / "nltk_data"
+if BUNDLED_NLTK_DATA_DIR.is_dir() and str(BUNDLED_NLTK_DATA_DIR) not in nltk.data.path:
+    nltk.data.path.insert(0, str(BUNDLED_NLTK_DATA_DIR))
+
 
 
 if BUNDLED_NLTK_DATA_DIR.is_dir() and str(BUNDLED_NLTK_DATA_DIR) not in nltk.data.path:
@@ -446,8 +449,9 @@ def ensure_nltk_language_data() -> None:
                 f"Unable to download NLTK data {package!r}: {error}. "
                 "Check network access or run "
                 "`python -m nltk.downloader wordnet omw-1.4 "
-                "averaged_perceptron_tagger_eng`."
-            ) from error
+                "averaged_perceptron_tagger_eng`. "
+                f"(Bundled data directory {BUNDLED_NLTK_DATA_DIR} exists: "
+                f"{BUNDLED_NLTK_DATA_DIR.is_dir()}.)" from error
         if not downloaded or not _nltk_resource_available(resource_paths):
             raise MissingLanguageDataError(
                 f"Unable to obtain NLTK data {package!r}. Check network access or run "
