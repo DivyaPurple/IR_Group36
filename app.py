@@ -1319,7 +1319,7 @@ def timing_conclusion(
     return f"{winner} had lower median {label}; the observed ranges did not overlap."
 
 # ============================================================================
-# Task E: Tolerant retrieval (wildcard, k-gram, edit distance, Soundex)
+# Task E: Tolerant retrieval (wildcard, k-gram, edit distance)
 # ============================================================================
 
 def term_kgrams(term: str, k: int = 3) -> tuple[str, ...]:
@@ -2657,10 +2657,9 @@ def main() -> None:
         st.markdown("**5. How tolerant was the retrieval model?**")
         st.markdown(
             "Wildcards use a k-gram index, spelling correction combines k-gram "
-            "candidates with edit distance, and Soundex adds phonetic suggestions. "
+            "candidates with edit distance. "
             "The typo benchmark in *E · Tolerant retrieval* shows the expected term "
             "among the top suggestions for all tested single-character errors. "
-            "Soundex can still return unrelated sound-alike terms."
         )
         st.markdown("**6. What are the limitations of the system?**")
         st.markdown(
@@ -2670,7 +2669,7 @@ def main() -> None:
             "- In-memory trees benchmarked on one vocabulary, one insertion order, "
             "one B-tree order and one machine.\n"
             "- Supported formats are TXT, DOCX and PDF; spreadsheets are not read.\n"
-            "- Soundex and edit distance work on single terms, not whole phrases."
+            "- Edit distance work on single terms, not whole phrases."
         )
         st.markdown("**7. How can the system be improved?**")
         st.markdown(
@@ -2679,7 +2678,6 @@ def main() -> None:
             "queries.\n"
             "- Test several B-tree orders and larger vocabularies, including "
             "disk-backed structures.\n"
-            "- Combine edit distance with phonetic scores when ranking suggestions."
         )
 
 
