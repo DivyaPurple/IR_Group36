@@ -1,0 +1,157 @@
+{
+  "evaluation_queries": [
+    {
+      "query": "running",
+      "surface_forms": [
+        "run",
+        "runs",
+        "ran",
+        "running"
+      ]
+    },
+    {
+      "query": "children",
+      "surface_forms": [
+        "child",
+        "children"
+      ]
+    },
+    {
+      "query": "better",
+      "surface_forms": [
+        "good",
+        "better"
+      ]
+    },
+    {
+      "query": "bought",
+      "surface_forms": [
+        "buy",
+        "buys",
+        "buying",
+        "bought"
+      ]
+    },
+    {
+      "query": "written",
+      "surface_forms": [
+        "write",
+        "writes",
+        "writing",
+        "wrote",
+        "written"
+      ]
+    },
+    {
+      "query": "feet",
+      "surface_forms": [
+        "foot",
+        "feet"
+      ]
+    },
+    {
+      "query": "mice",
+      "surface_forms": [
+        "mouse",
+        "mice"
+      ]
+    },
+    {
+      "query": "stolen",
+      "surface_forms": [
+        "steal",
+        "steals",
+        "stealing",
+        "stole",
+        "stolen"
+      ]
+    },
+    {
+      "query": "men",
+      "surface_forms": [
+        "man",
+        "men"
+      ]
+    },
+    {
+      "query": "the man",
+      "surface_forms": [
+        "the man"
+      ]
+    },
+    {
+      "query": "his wife",
+      "surface_forms": [
+        "his wife"
+      ]
+    },
+    {
+      "query": "to be",
+      "surface_forms": [
+        "to be"
+      ]
+    }
+  ],
+  "spelling_typos": [
+    {
+      "typo": "crtainly",
+      "correct_term": "certainly",
+      "edit_type": "deletion"
+    },
+    {
+      "typo": "sherolck",
+      "correct_term": "sherlock",
+      "edit_type": "transposition"
+    },
+    {
+      "typo": "sherloc",
+      "correct_term": "sherlock",
+      "edit_type": "deletion"
+    },
+    {
+      "typo": "speckeld",
+      "correct_term": "speckled",
+      "edit_type": "transposition"
+    },
+    {
+      "typo": "adventur",
+      "correct_term": "adventure",
+      "edit_type": "deletion"
+    },
+    {
+      "typo": "recieve",
+      "correct_term": "receive",
+      "edit_type": "transposition"
+    },
+    {
+      "typo": "conection",
+      "correct_term": "connection",
+      "edit_type": "deletion"
+    },
+    {
+      "typo": "writen",
+      "correct_term": "written",
+      "edit_type": "deletion"
+    },
+    {
+      "typo": "marriag",
+      "correct_term": "marriage",
+      "edit_type": "deletion"
+    },
+    {
+      "typo": "detecive",
+      "correct_term": "detective",
+      "edit_type": "deletion"
+    },
+    {
+      "typo": "boscombee",
+      "correct_term": "boscombe",
+      "edit_type": "insertion"
+    },
+    {
+      "typo": "holnes",
+      "correct_term": "holmes",
+      "edit_type": "substitution"
+    }
+  ]
+}
